@@ -1,0 +1,150 @@
+:root {
+  color: #1c2430;
+  background: #eef2f6;
+  font-family: "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.page-header p,
+.hint {
+  margin: 0.25rem 0 0;
+  color: #5c6b7a;
+}
+
+.card {
+  margin-top: 1.25rem;
+  padding: 1.25rem 1.35rem 1.5rem;
+  background: #fff;
+  border: 1px solid #e1e7ee;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(28, 36, 48, 0.04);
+}
+
+.card h2 {
+  margin: 0 0 0.35rem;
+}
+
+.card .hint {
+  margin: 0;
+}
+
+.card > .section-action {
+  margin-top: 0.75rem;
+}
+
+form { display: grid; gap: 0.85rem; margin-top: 1rem; }
+
+.split {
+  display: grid;
+  gap: 0.85rem;
+  grid-template-columns: 1fr;
+}
+
+label { display: grid; gap: 0.35rem; font-weight: 600; }
+
+input,
+textarea,
+button { font: inherit; }
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #c9d3de;
+  border-radius: 8px;
+  background: #fff;
+  font-weight: 400;
+}
+
+button {
+  justify-self: start;
+  padding: 0.55rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  background: #1f4e79;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:disabled { opacity: 0.55; cursor: not-allowed; }
+
+.field-error,
+.alert.error { color: #9b2335; }
+
+.alert {
+  margin: 0.25rem 0 0;
+  padding: 0.65rem 0.8rem;
+  border-radius: 8px;
+}
+
+.alert.ok { color: #0f6b45; background: #e8f6ef; }
+.alert.error { background: #fdecee; }
+
+.loading { color: #1f4e79; }
+
+.empty { color: #5c6b7a; }
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 0.75rem;
+  border: 1px solid #e6edf4;
+  border-radius: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-weight: 400;
+}
+
+th,
+td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid #e6edf4;
+  text-align: left;
+  vertical-align: top;
+  white-space: normal;
+  word-break: break-word;
+}
+
+th {
+  background: #f7fafc;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+tr:last-child td { border-bottom: 0; }
+
+.pager {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.85rem;
+}
+
+button.ghost {
+  background: #fff;
+  color: #1f4e79;
+  border: 1px solid #c9d3de;
+}
+
+.result {
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+}
+
+h3, h4 { margin-bottom: 0.35rem; }
+
+@media (min-width: 720px) {
+  .split { grid-template-columns: 1fr 1fr; }
+}
